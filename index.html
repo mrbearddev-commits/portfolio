@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MR BEARD DEVELOPER STUDIO — Games</title>
+<meta name="description" content="MR BEARD DEVELOPER STUDIO — Independent mobile game studio. Games on Google Play and App Store. Privacy, Terms and Data Deletion in one hub.">
+<meta property="og:title" content="MR BEARD DEVELOPER STUDIO">
+<meta property="og:description" content="We make games you can't put down. Google Play & App Store.">
+<meta property="og:image" content="assets/img/logo-dark.jpg">
+<link rel="icon" href="assets/img/logo-dark.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar"><div class="container topbar-in">
+  <a class="brand" href="#"><img src="assets/img/logo-dark.jpg" alt="MR BEARD"><span>MR BEARD<small>DEVELOPER STUDIO</small></span></a>
+  <nav><a href="#games" data-i18n="navGames">Games</a><a href="#studio" data-i18n="navStudio">Studio</a><a href="#privacy" data-i18n="navPrivacy">Privacy</a><a href="#contact" data-i18n="navContact">Contact</a></nav>
+  <div style="display:flex;gap:8px;align-items:center"><button class="lang" id="langBtn">TR</button><a class="btn small" href="#games" data-i18n="ctaGames">Explore Games</a></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <span class="eyebrow"><i></i><span data-i18n="heroEyebrow">Independent Mobile Game Studio</span></span>
+    <h1 data-i18n="heroTitle">We make games <span>you can't</span> <em>put down.</em></h1>
+    <p class="lead" data-i18n="heroLead">MR BEARD builds immersive, story-rich mobile games - from quick casual puzzles to long, tactical shooters and shifting mazes. Play on Google Play and the App Store.</p>
+    <div class="hero-cta"><a class="btn red" href="#games" data-i18n="ctaGames">Explore Games</a><a class="btn ghost" href="#studio" data-i18n="ctaStudio">Meet the Studio</a></div>
+    <div class="store-row">
+      <a class="store-badge" href="#games"><span style="font-size:22px">▶</span><span><small>GET IT ON</small><b>Google Play</b></span></a>
+      <a class="store-badge" href="#games"><span style="font-size:22px"></span><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store-badge" href="#games"><span style="font-size:22px">◉</span><span><small>Wishlist on</small><b>Steam</b></span></a>
+    </div>
+    <p class="mini" style="margin-top:14px" data-i18n="storeNote">All games link to their official store pages. Privacy, Terms and Data Deletion are handled in one place for every game.</p>
+  </div>
+  <div class="hero-card">
+    <img src="assets/games/beard-strike.webp" alt="Beard Strike">
+    <div class="hero-card-in">
+      <div class="pills"><span class="pill red">FEATURED</span><span class="pill">Top-Down Royale</span><span class="pill green">Coming Soon</span></div>
+      <h3 style="margin:0">Beard Strike: Top-Down Royale</h3>
+      <p class="mini">Battle Royale + 5v5 + Bomb Defusal. Multi-floor buildings, smart aim, joystick controls.</p>
+      <div style="display:flex;gap:8px;margin-top:12px"><a class="btn small" href="#games">See All Games</a><a class="btn small ghost" href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Privacy Hub →</a></div>
+    </div>
+  </div>
+</div>
+<div class="container"><div class="stats">
+  <div class="stat"><b>4</b><span>Games in portfolio</span></div>
+  <div class="stat"><b>3</b><span>Platforms: Play / App Store / Steam</span></div>
+  <div class="stat"><b>Unity</b><span>Engine • Mobile-first</span></div>
+  <div class="stat"><b>1 Hub</b><span>Privacy • Terms • Data Deletion</span></div>
+</div></div>
+</section>
+
+<section class="section" id="games"><div class="container">
+  <div class="section-head"><div><h2 data-i18n="gamesTitle">Our Games</h2><p data-i18n="gamesSub">Tap a card for details, features and store links. New games are added here first.</p></div></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all" data-i18n="all">All</button>
+    <button class="filter" data-filter="google-play" data-i18n="google">Google Play</button>
+    <button class="filter" data-filter="app-store" data-i18n="apple">App Store</button>
+    <button class="filter" data-filter="steam" data-i18n="steam">Steam</button>
+    <button class="filter" data-filter="coming" data-i18n="coming">Coming Soon</button>
+    <input class="search" id="searchInput" data-i18n-ph="searchPh" placeholder="Search games...">
+  </div>
+  <div class="grid" id="gamesGrid"></div>
+  <p class="mini" style="margin-top:14px">Store buttons show “#” until you paste the real Play / App Store link in <b>assets/js/games.js</b>. See README for exactly where. For store listings, use the Legal Hub URL below for Privacy Policy.</p>
+</div></section>
+
+<section class="section" id="studio"><div class="container">
+  <div class="section-head"><div><h2 data-i18n="studioTitle">A small studio, big worlds.</h2><p data-i18n="studioSub">We focus on one thing: games that make you fall in love and keep playing.</p></div></div>
+  <div class="two">
+    <div class="panel"><h3 data-i18n="p1Title">Immersive, not shallow</h3><p data-i18n="p1">Realistic visuals, atmosphere and sound that pull you in.</p><h3 data-i18n="p2Title">Built for mobile</h3><p data-i18n="p2">One-thumb controls, joystick + smart aim, clear UI.</p></div>
+    <div class="panel"><h3 data-i18n="p3Title">Made to finish slowly</h3><p data-i18n="p3">Quests, progression and secrets that reward players who stay.</p><h3 data-i18n="p4Title">Fair &amp; transparent</h3><p data-i18n="p4">One Privacy Policy, one Terms page, one Data Deletion flow for every game.</p></div>
+  </div>
+  <div class="panel" style="margin-top:18px"><h3 data-i18n="processTitle">How we build</h3><p data-i18n="processSub">Idea - prototype - polish - launch - live updates.</p>
+    <div class="steps"><div class="step"><b>01</b><br><strong>Idea</strong><br><span class="mini">Core loop first</span></div><div class="step"><b>02</b><br><strong>Prototype</strong><br><span class="mini">Playable in days</span></div><div class="step"><b>03</b><br><strong>Polish</strong><br><span class="mini">Controls, UI, feel</span></div><div class="step"><b>04</b><br><strong>Launch</strong><br><span class="mini">Play + App Store</span></div><div class="step"><b>05</b><br><strong>LiveOps</strong><br><span class="mini">Updates from feedback</span></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="privacy"><div class="container">
+  <div class="section-head"><div><h2 data-i18n="privacyTitle">Privacy, Terms &amp; Support — one hub</h2><p data-i18n="privacySub">Google Play and App Store listings for every MR BEARD game point to the same legal hub.</p></div></div>
+  <div class="legal-grid">
+    <div class="legal-card"><b data-i18n="privacyCard">Privacy Policy</b><p data-i18n="privacyDesc">What we collect, why, and how ads / analytics work.</p><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener"><span data-i18n="openHub">Open Legal Hub</span> →</a></div>
+    <div class="legal-card"><b data-i18n="termsCard">Terms of Use</b><p data-i18n="termsDesc">The rules for playing our games and using this site.</p><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener"><span data-i18n="openHub">Open Legal Hub</span> →</a></div>
+    <div class="legal-card"><b data-i18n="deleteCard">Data Deletion</b><p data-i18n="deleteDesc">How to request deletion of your game data.</p><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener"><span data-i18n="openHub">Open Legal Hub</span> →</a></div>
+  </div>
+  <div class="panel" style="margin-top:16px"><h3 data-i18n="supportTitle">Support</h3><p data-i18n="supportDesc">Stuck, bug, or want a feature? Email us.</p><p><b>Legal Hub:</b> <a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">https://mrbearddev-commits.github.io/web/</a><br><b>Email:</b> <a href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a></p><p class="mini">Store submission checklist: Use this Legal Hub URL as Privacy Policy URL in Play Console + App Store Connect for every game. Use the same email as Support / Contact.</p></div>
+</div></section>
+
+<section class="section" id="contact"><div class="container">
+  <div class="contact">
+    <div class="panel"><h2 data-i18n="contactTitle">Let's talk</h2><p data-i18n="contactSub">For players, press, publishers and collaborators.</p>
+      <form id="contactForm" style="display:grid;gap:12px;margin-top:14px"><div><label data-i18n="name">Name</label><input id="fName" required></div><div><label data-i18n="email">Email</label><input id="fEmail" type="email" required></div><div><label data-i18n="msg">Message</label><textarea id="fMsg" rows="4" required></textarea></div><button class="btn red" type="submit" data-i18n="send">Send via Email</button></form>
+    </div>
+    <div class="panel"><img src="assets/img/logo-light.jpg" alt="MR BEARD light logo" style="border-radius:14px;border:1px solid var(--line)"><p style="margin-top:12px"><b>MR BEARD DEVELOPER STUDIO</b><br><span class="mini">Independent mobile game studio<br>Unity • Google Play • App Store • Steam</span></p><p><a class="btn small" href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a> <a class="btn small ghost" href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Legal Hub</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container footer-grid"><div><b style="color:#fff">MR BEARD DEVELOPER STUDIO</b><br><span data-i18n="footerNote">All games, logos and art belong to the studio.</span></div><div style="display:flex;gap:14px;flex-wrap:wrap"><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Privacy Policy</a><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Terms of Use</a><a href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Data Deletion</a><a href="mailto:mr.beard.dev@gmail.com">Support</a></div></div></footer>
+
+<div class="modal" id="modal"><div class="modal-box"><button class="close" onclick="closeModal()">✕</button><img id="modalImg" src="" alt=""><div class="modal-in"><h2 id="modalTitle" style="margin:0"></h2><p class="mini" id="modalGenre"></p><p id="modalDesc"></p><ul class="list" id="modalFeatures"></ul><div style="display:flex;gap:8px;flex-wrap:wrap" id="modalStores"></div></div></div></div>
+
+<script src="assets/js/games.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
