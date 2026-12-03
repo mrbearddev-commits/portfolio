@@ -1,0 +1,16 @@
+name: MoveUp
+on: [push]
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mv KlasorAdin/* .
+          mv KlasorAdin/.* . 2>/dev/null || true
+          rmdir KlasorAdin
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add .
+          git commit -m "Ust klasor kaldirildi"
+          git push
