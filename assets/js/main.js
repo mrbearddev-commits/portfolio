@@ -102,6 +102,8 @@ function openGame(id){
   document.getElementById('modalGenre').textContent=g.genre+' - '+g.statusLabel[lang];
   document.getElementById('modalDesc').textContent=g.desc[lang];
   document.getElementById('modalFeatures').innerHTML=g.features[lang].map(f=>'<li>'+f+'</li>').join('');
+  document.getElementById('modalShots').innerHTML=(g.shots||[]).map((s,i)=>'<a href="'+s+'" target="_blank" rel="noopener"><img src="'+s+'" alt="'+g.title+' screenshot '+(i+1)+'" loading="lazy"></a>').join('');
+  document.getElementById('modalShots').scrollLeft=0;
   document.getElementById('modalStores').innerHTML=storeButtons(g,'')+'<a class="btn ghost" href="'+LEGAL_HUB+'" target="_blank" rel="noopener">Privacy Policy</a>';
   document.getElementById('modal').classList.add('open');
 }
