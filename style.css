@@ -93,3 +93,5 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);f
 .shots:empty{display:none}
 .shots a{flex:0 0 auto;scroll-snap-align:start}
 .modal-box .shots img{width:auto;height:360px;border-radius:14px}
+
+.modal-box #modalImg[src*="color-clock"]{height:auto}

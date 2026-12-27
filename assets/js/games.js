@@ -6,7 +6,7 @@ const GAMES = [
     id:"color-clock", title:"Color Clock - Pin Wheel", genre:"Casual Puzzle",
     platforms:["google-play"], status:"live",
     statusLabel:{en:"Out now", tr:"Yayında"},
-    image:"https://play-lh.googleusercontent.com/pcsb/AEecphbwvE_fZQLRg0KQRktvR1xeSKF1iQu56-su1b_ENhl5LtIAFyganvnNoGZEjg-sFb2m7SumBZsx3UKeT9dcLgDncdUmCw=w1600-h1600", accent:"#FFD23F",
+    image:"assets/games/color-clock.webp", accent:"#FFD23F",
     shots:[
       "https://play-lh.googleusercontent.com/pcsb/AEecphbwvE_fZQLRg0KQRktvR1xeSKF1iQu56-su1b_ENhl5LtIAFyganvnNoGZEjg-sFb2m7SumBZsx3UKeT9dcLgDncdUmCw=w1600-h1600",
       "https://play-lh.googleusercontent.com/pcsb/AEecphbPivYM-H1TwQCNugagir6B2cNxWMDxWZyNtY7Nbqx1tebbwvb2YkUHcKLk9cGdxkL-b6pOPVZPe7stD-Vg2ZXUC7fCJ8A=w1600-h1600",
