@@ -95,3 +95,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);f
 .modal-box .shots img{width:auto;height:360px;border-radius:14px}
 
 .modal-box #modalImg[src*="color-clock"]{height:auto}
+
+.store-link{display:inline-flex;align-items:center;height:48px}
+.card .store-link img,.modal-box .store-link img{width:auto;max-width:none;height:48px;object-fit:contain}
+.card .store-link.gp img,.modal-box .store-link.gp img{height:72px;margin:-12px}
+.card-actions,#modalStores{align-items:center;column-gap:14px!important}

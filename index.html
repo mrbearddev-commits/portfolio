@@ -9,7 +9,7 @@
 <meta property="og:description" content="We make games you can't put down. Google Play & App Store.">
 <meta property="og:image" content="assets/img/logo-dark.jpg">
 <link rel="icon" href="assets/img/logo-dark.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="topbar"><div class="container topbar-in">
@@ -23,28 +23,27 @@
   <div>
     <span class="eyebrow"><i></i><span data-i18n="heroEyebrow">Independent Mobile Game Studio</span></span>
     <h1 data-i18n="heroTitle">We make games <span>you can't</span> <em>put down.</em></h1>
-    <p class="lead" data-i18n="heroLead">MR BEARD builds immersive, story-rich mobile games - from quick casual puzzles to long, tactical shooters and shifting mazes. Play on Google Play and the App Store.</p>
+    <p class="lead" data-i18n="heroLead">MR BEARD builds immersive, story-rich mobile games - from quick color matching to 3D word puzzles. Play on Google Play and the App Store.</p>
     <div class="hero-cta"><a class="btn red" href="#games" data-i18n="ctaGames">Explore Games</a><a class="btn ghost" href="#studio" data-i18n="ctaStudio">Meet the Studio</a></div>
     <div class="store-row" style="align-items:center">
-      <a href="#games" aria-label="Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:72px;margin:-12px"></a>
-      <a href="#games" aria-label="App Store"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" style="height:48px"></a>
-      <a class="store-badge" href="#games" style="min-width:0;height:48px"><img src="https://store.steampowered.com/favicon.ico" alt="" style="width:24px;height:24px"><span><small>Wishlist on</small><b>Steam</b></span></a>
+      <a href="https://play.google.com/store/apps/details?id=com.mrbearddev.ColorClock" target="_blank" rel="noopener" aria-label="Color Clock - Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:72px;margin:-12px"></a>
+      <a href="https://apps.apple.com/tr/app/gizmo-word-3d-word-puzzle/id6847301286" target="_blank" rel="noopener" aria-label="Gizmo Word - App Store"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" style="height:48px"></a>
     </div>
     <p class="mini" style="margin-top:14px" data-i18n="storeNote">All games link to their official store pages. Privacy, Terms and Data Deletion are handled in one place for every game.</p>
   </div>
   <div class="hero-card">
-    <img src="assets/games/beard-strike.webp" alt="Beard Strike">
+    <img src="assets/games/color-clock.webp" alt="Color Clock">
     <div class="hero-card-in">
-      <div class="pills"><span class="pill red">FEATURED</span><span class="pill">Top-Down Royale</span><span class="pill green">Coming Soon</span></div>
-      <h3 style="margin:0">Beard Strike: Top-Down Royale</h3>
-      <p class="mini">Battle Royale + 5v5 + Bomb Defusal. Multi-floor buildings, smart aim, joystick controls.</p>
+      <div class="pills"><span class="pill red">FEATURED</span><span class="pill">Casual Puzzle</span><span class="pill green">Out now</span></div>
+      <h3 style="margin:0">Color Clock - Pin Wheel</h3>
+      <p class="mini">Spin the wheel, match the colors, beat the clock.</p>
       <div style="display:flex;gap:8px;margin-top:12px"><a class="btn small" href="#games">See All Games</a><a class="btn small ghost" href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Privacy Hub →</a></div>
     </div>
   </div>
 </div>
 <div class="container"><div class="stats">
-  <div class="stat"><b>6</b><span>Games in portfolio</span></div>
-  <div class="stat"><b>3</b><span>Platforms: Play / App Store / Steam</span></div>
+  <div class="stat"><b>2</b><span>Games in portfolio</span></div>
+  <div class="stat"><b>2</b><span>Platforms: Play / App Store</span></div>
   <div class="stat"><b>Unity</b><span>Engine • Mobile-first</span></div>
   <div class="stat"><b>1 Hub</b><span>Privacy • Terms • Data Deletion</span></div>
 </div></div>
@@ -56,12 +55,9 @@
     <button class="filter active" data-filter="all" data-i18n="all">All</button>
     <button class="filter" data-filter="google-play" data-i18n="google">Google Play</button>
     <button class="filter" data-filter="app-store" data-i18n="apple">App Store</button>
-    <button class="filter" data-filter="steam" data-i18n="steam">Steam</button>
-    <button class="filter" data-filter="coming" data-i18n="coming">Coming Soon</button>
     <input class="search" id="searchInput" data-i18n-ph="searchPh" placeholder="Search games...">
   </div>
   <div class="grid" id="gamesGrid"></div>
-  <p class="mini" style="margin-top:14px">Store buttons show “#” until you paste the real Play / App Store link in <b>assets/js/games.js</b>. See README for exactly where. For store listings, use the Legal Hub URL below for Privacy Policy.</p>
 </div></section>
 
 <section class="section" id="studio"><div class="container">
@@ -90,7 +86,7 @@
     <div class="panel"><h2 data-i18n="contactTitle">Let's talk</h2><p data-i18n="contactSub">For players, press, publishers and collaborators.</p>
       <form id="contactForm" style="display:grid;gap:12px;margin-top:14px"><div><label data-i18n="name">Name</label><input id="fName" required></div><div><label data-i18n="email">Email</label><input id="fEmail" type="email" required></div><div><label data-i18n="msg">Message</label><textarea id="fMsg" rows="4" required></textarea></div><button class="btn red" type="submit" data-i18n="send">Send via Email</button></form>
     </div>
-    <div class="panel"><img src="assets/img/logo-light.jpg" alt="MR BEARD light logo" style="border-radius:14px;border:1px solid var(--line)"><p style="margin-top:12px"><b>MR BEARD DEVELOPER STUDIO</b><br><span class="mini">Independent mobile game studio<br>Unity • Google Play • App Store • Steam</span></p><p><a class="btn small" href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a> <a class="btn small ghost" href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Legal Hub</a></p></div>
+    <div class="panel"><img src="assets/img/logo-light.jpg" alt="MR BEARD light logo" style="border-radius:14px;border:1px solid var(--line)"><p style="margin-top:12px"><b>MR BEARD DEVELOPER STUDIO</b><br><span class="mini">Independent mobile game studio<br>Unity • Google Play • App Store</span></p><p><a class="btn small" href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a> <a class="btn small ghost" href="https://mrbearddev-commits.github.io/web/" target="_blank" rel="noopener">Legal Hub</a></p></div>
   </div>
 </div></section>
 </main>
@@ -99,7 +95,7 @@
 
 <div class="modal" id="modal"><div class="modal-box"><button class="close" onclick="closeModal()">✕</button><img id="modalImg" src="" alt=""><div class="modal-in"><h2 id="modalTitle" style="margin:0"></h2><p class="mini" id="modalGenre"></p><p id="modalDesc"></p><ul class="list" id="modalFeatures"></ul><div class="shots" id="modalShots"></div><div style="display:flex;gap:8px;flex-wrap:wrap" id="modalStores"></div></div></div></div>
 
-<script src="assets/js/games.js?v=3"></script>
-<script src="assets/js/main.js?v=3"></script>
+<script src="assets/js/games.js?v=4"></script>
+<script src="assets/js/main.js?v=4"></script>
 </body>
 </html>

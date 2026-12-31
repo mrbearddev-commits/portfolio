@@ -5,7 +5,7 @@ const T = {
     navGames:"Games", navStudio:"Studio", navPrivacy:"Privacy", navContact:"Contact",
     heroEyebrow:"Independent Mobile Game Studio",
     heroTitle:"We make games <span>you can't</span> <em>put down.</em>",
-    heroLead:"MR BEARD builds immersive, story-rich mobile games - from quick casual puzzles to long, tactical shooters and shifting mazes. Play on Google Play and the App Store.",
+    heroLead:"MR BEARD builds immersive, story-rich mobile games - from quick color matching to 3D word puzzles. Play on Google Play and the App Store.",
     ctaGames:"Explore Games", ctaStudio:"Meet the Studio",
     storeNote:"All games link to their official store pages. Privacy, Terms and Data Deletion are handled in one place for every game.",
     gamesTitle:"Our Games", gamesSub:"Tap a card for details, features and store links. New games are added here first.",
@@ -33,7 +33,7 @@ const T = {
     navGames:"Oyunlar", navStudio:"Studyo", navPrivacy:"Gizlilik", navContact:"Iletisim",
     heroEyebrow:"Bagimsiz Mobil Oyun Studyosu",
     heroTitle:"Birakamayacagin <span>oyunlar</span> <em>yapiyoruz.</em>",
-    heroLead:"MR BEARD; hizli casual bulmacalardan uzun taktiksel nisanci oyunlarina ve surekli degisen labirentlere kadar surukleyici, hikayesi guclu mobil oyunlar yapiyor. Google Play ve App Store'da oyna.",
+    heroLead:"MR BEARD; hizli renk eslestirmeden 3D kelime bulmacalarina surukleyici mobil oyunlar yapiyor. Google Play ve App Store'da oyna.",
     ctaGames:"Oyunlari Kesfet", ctaStudio:"Studyoyu Tani",
     storeNote:"Tum oyunlar resmi magaza sayfalarina baglanir. Gizlilik, Kosullar ve Veri Silme her oyun icin tek yerden yonetilir.",
     gamesTitle:"Oyunlarimiz", gamesSub:"Detay, ozellik ve magaza baglantilari icin karta dokun. Yeni oyunlar once burada yayinlanir.",
@@ -69,13 +69,15 @@ function applyLang(){
   document.getElementById('langBtn').textContent = lang==='en' ? 'TR' : 'EN';
   renderGames();
 }
-function storeButtons(g, size){
-  size=size||'small';
-  let h='';
-  if(g.stores.googlePlay) h+='<a class="btn '+size+' ghost" href="'+g.stores.googlePlay+'" target="_blank" rel="noopener">Google Play</a>';
-  if(g.stores.appStore) h+='<a class="btn '+size+' ghost" href="'+g.stores.appStore+'" target="_blank" rel="noopener">App Store</a>';
-  if(g.stores.steam) h+='<a class="btn '+size+' ghost" href="'+g.stores.steam+'" target="_blank" rel="noopener">Steam</a>';
-  return h;
+const BADGES = {
+  googlePlay:{label:'Get it on Google Play', cls:'gp', src:'https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'},
+  appStore:{label:'Download on the App Store', cls:'as', src:'https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg'}
+};
+function storeButtons(g){
+  return Object.keys(BADGES).filter(k=>g.stores[k]).map(k=>{
+    const b=BADGES[k];
+    return '<a class="store-link '+b.cls+'" href="'+g.stores[k]+'" target="_blank" rel="noopener" aria-label="'+g.title+' - '+b.label+'"><img src="'+b.src+'" alt="'+b.label+'"></a>';
+  }).join('');
 }
 function renderGames(){
   const grid=document.getElementById('gamesGrid');
@@ -104,7 +106,7 @@ function openGame(id){
   document.getElementById('modalFeatures').innerHTML=g.features[lang].map(f=>'<li>'+f+'</li>').join('');
   document.getElementById('modalShots').innerHTML=(g.shots||[]).map((s,i)=>'<a href="'+s+'" target="_blank" rel="noopener"><img src="'+s+'" alt="'+g.title+' screenshot '+(i+1)+'" loading="lazy"></a>').join('');
   document.getElementById('modalShots').scrollLeft=0;
-  document.getElementById('modalStores').innerHTML=storeButtons(g,'')+'<a class="btn ghost" href="'+LEGAL_HUB+'" target="_blank" rel="noopener">Privacy Policy</a>';
+  document.getElementById('modalStores').innerHTML=storeButtons(g)+'<a class="btn ghost" href="'+LEGAL_HUB+'" target="_blank" rel="noopener">Privacy Policy</a>';
   document.getElementById('modal').classList.add('open');
 }
 function closeModal(){ document.getElementById('modal').classList.remove('open'); }
