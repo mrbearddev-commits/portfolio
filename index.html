@@ -18,14 +18,15 @@
 <meta property="og:image" content="https://mrbearddev-commits.github.io/portfolio/assets/games/color-clock.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/logo-light.jpg">
-<link rel="stylesheet" href="style.css?v=5">
+<script>(function(){var t;try{t=localStorage.getItem('mrbeard_theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t})()</script>
+<link rel="stylesheet" href="style.css?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mrbearddev-commits.github.io/portfolio/#studio", "name": "MR BEARD Developer Studio", "url": "https://mrbearddev-commits.github.io/portfolio/", "logo": "https://mrbearddev-commits.github.io/portfolio/assets/img/logo-light.jpg", "email": "mr.beard.dev@gmail.com"}, {"@type": ["VideoGame", "MobileApplication"], "name": "Color Clock - Pin Wheel", "description": "Spin the wheel, match the colors and beat the clock. Color Clock is a casual puzzle game where quick eyes and good timing count.", "url": "https://mrbearddev-commits.github.io/portfolio/#color-clock", "image": "https://mrbearddev-commits.github.io/portfolio/assets/games/color-clock.webp", "operatingSystem": "Android", "applicationCategory": "GameApplication", "installUrl": "https://play.google.com/store/apps/details?id=com.mrbearddev.ColorClock", "author": {"@id": "https://mrbearddev-commits.github.io/portfolio/#studio"}}, {"@type": ["VideoGame", "MobileApplication"], "name": "Gizmo Word - 3D Word Puzzle", "description": "Spin a 3D cube to reveal letters, build words and fill the crossword grid before time runs out.", "url": "https://mrbearddev-commits.github.io/portfolio/#gizmo-word", "image": "https://mrbearddev-commits.github.io/portfolio/assets/games/IMG_0053.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "installUrl": "https://apps.apple.com/tr/app/gizmo-word-3d-word-puzzle/id6847301286", "author": {"@id": "https://mrbearddev-commits.github.io/portfolio/#studio"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="./"><img src="assets/img/logo-dark.jpg" alt="" width="40" height="40">MR BEARD</a>
-<nav><a href="#games">Games</a><a class="hide" href="#about">About</a><a href="#support">Support</a><a class="lang" href="tr/" hreflang="tr">Türkçe</a></nav>
+<a class="brand" href="./"><img class="mark on-dark" src="assets/img/mark-dark.png" alt=""><img class="mark on-light" src="assets/img/mark-light.png" alt="">MR BEARD</a>
+<nav><a href="#games">Games</a><a class="hide" href="#about">About</a><a href="#support">Support</a><a class="lang" href="tr/" hreflang="tr">Türkçe</a><button type="button" id="theme" aria-label="Switch light or dark mode" title="Switch light or dark mode"><span class="on-dark">☀️</span><span class="on-light">🌙</span></button></nav>
 </div></header>
 <main id="main">
 <section class="hero wrap"><p class="kind">Independent mobile game studio</p><h1>Mobile puzzle games by MR&nbsp;BEARD</h1><p class="lead">Match colors against the clock in Color Clock, or spin a 3D cube to build words in Gizmo Word.</p><a class="btn" href="#games">See the games</a></section>
@@ -47,5 +48,6 @@
 <section class="wrap" id="support"><h2>Support and legal</h2><p class="text">Found a bug or have a suggestion? Email us and include the game name and your device.</p><p><a class="btn" href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a></p><p class="links"><a href="https://mrbearddev-commits.github.io/web/privacy.html">Privacy Policy</a><a href="https://mrbearddev-commits.github.io/web/terms.html">Terms of Use</a><a href="https://mrbearddev-commits.github.io/web/data-deletion.html">Data Deletion</a></p></section>
 </main>
 <footer><div class="wrap"><p>© 2026 MR BEARD Developer Studio. All rights reserved.</p><p>Google Play and the Google Play logo are trademarks of Google LLC. Apple and App Store are trademarks of Apple Inc.</p></div></footer>
+<script>document.getElementById('theme').onclick=function(){var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;try{localStorage.setItem('mrbeard_theme',t)}catch(e){}}</script>
 </body>
 </html>
