@@ -44,3 +44,4 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:24px 0;color:var
 html[data-theme="light"] .on-dark,html[data-theme="light"] .brand img.on-dark{display:none}
 html[data-theme="light"] .on-light,html[data-theme="light"] .brand img.on-light{display:inline}
 @media(max-width:400px){nav{gap:8px;font-size:13px}.wrap.bar{padding:0 12px}.brand{gap:6px;font-size:13px}.brand img.mark{height:36px}}
+nav a{display:inline-block;padding:4px 0}
