@@ -45,3 +45,14 @@ html[data-theme="light"] .on-dark,html[data-theme="light"] .brand img.on-dark{di
 html[data-theme="light"] .on-light,html[data-theme="light"] .brand img.on-light{display:inline}
 @media(max-width:400px){nav{gap:8px;font-size:13px}.wrap.bar{padding:0 12px}.brand{gap:6px;font-size:13px}.brand img.mark{height:36px}}
 nav a{display:inline-block;padding:4px 0}
+.btn.alt{background:none;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent);margin-top:8px}
+.testlink{color:var(--accent);font-weight:700}
+.test{background:var(--surface);border:2px solid var(--accent);border-radius:20px;padding:28px}
+.steps{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.steps h3{font-size:19px;margin:12px 0 6px}
+.steps p{color:var(--muted);margin:0 0 16px}
+.steps .btn{margin-top:auto;align-self:stretch;text-align:center}
+.num{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-weight:800}
+.note{color:var(--muted);margin:0;overflow-wrap:anywhere}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.test{padding:20px}}
